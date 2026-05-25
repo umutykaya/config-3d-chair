@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-config3dchair-dev-f78c5-authRole",
+      "UnauthRoleArn": "arn:aws:iam::585008043730:role/amplify-config3dchair-dev-f78c5-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::585008043730:role/amplify-config3dchair-dev-f78c5-authRole",
+      "Region": "eu-west-1",
+      "DeploymentBucketName": "amplify-config3dchair-dev-f78c5-deployment",
+      "UnauthRoleName": "amplify-config3dchair-dev-f78c5-unauthRole",
+      "StackName": "amplify-config3dchair-dev-f78c5",
+      "StackId": "arn:aws:cloudformation:eu-west-1:585008043730:stack/amplify-config3dchair-dev-f78c5/09bd3cf0-545b-11f1-a69d-0208943d1a05",
+      "AmplifyAppId": "d662vhrsbuu91"
+    },
+    "categories": {
+      "hosting": {
+        "S3AndCloudFront": {}
+      }
+    }
+  }
+}

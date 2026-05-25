@@ -1,0 +1,22 @@
+{
+  "name": "Tayamed 3D Yapılandırıcı",
+  "short_name": "Tayamed 3D",
+  "description": "Tayamed 3D wheelchair configurator — choose frame, seat and rim colours in real time.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1416",
+  "theme_color": "#0d1416",
+  "lang": "tr",
+  "categories": ["lifestyle", "shopping", "utilities"],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
